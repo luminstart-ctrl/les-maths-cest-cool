@@ -1,0 +1,19 @@
+# Dépendances, build et secrets
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs, système et fichiers de travail locaux
+*.log
+.DS_Store
+build-activity.log
+craft.json
+feed.json
+transcript.json
+usage.json
+investigation.cany
+capture/
+inbox/

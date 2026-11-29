@@ -1,6 +1,6 @@
 // Service worker minimal : réseau d'abord, cache en secours.
 // Les mises à jour sont donc toujours servies en priorité depuis Vercel.
-const CACHE = 'maths-cool-v1'
+const CACHE = 'maths-cool-v2'
 const SHELL = ['/', '/index.html', '/favicon.svg', '/icons/icon-192.png', '/icons/icon-512.png']
 
 self.addEventListener('install', (event) => {

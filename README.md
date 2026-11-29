@@ -71,6 +71,7 @@ Le schéma crée trois tables : `reports` (signalements), `banned_users` (compte
 4. Dans Supabase > **Authentication > URL Configuration**, ajoute l’URL Vercel dans **Site URL** et dans **Redirect URLs** (sinon les liens de confirmation d’email ne renverront pas vers l’app).
 5. Teste depuis le téléphone : la caméra (QR code des duels et scan de cours) exige HTTPS, automatique avec Vercel.
 6. Il faut aussi un compte **GitHub** : Vercel importe le dépôt depuis GitHub. Le dossier `app/` doit donc être poussé sur GitHub avant l’import. Le compte Vercel gratuit suffit.
+7. Une fois le dépôt connecté dans Vercel, chaque push sur `main` déclenche un déploiement automatique. Les variables d’environnement doivent être renseignées avant le premier build, car Vite les intègre au moment de la compilation.
 
 ## Installer l’application sur un téléphone
 
